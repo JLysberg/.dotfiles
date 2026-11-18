@@ -176,7 +176,12 @@ if tmux has-session -t "=$session" 2>/dev/null; then
     exit 1
   fi
 elif [[ -n ${TMUX:-} ]]; then
-  tmux new-session -d -s "$session" -c "$directory"
+  # Start at the current client's size: growing an 80x24 detached session on
+  # switch-client would stretch the sidebar along with the other panes.
+  client_width=$(tmux display-message -p '#{client_width}')
+  client_height=$(tmux display-message -p '#{client_height}')
+  tmux new-session -d -x "$client_width" -y "$client_height" \
+    -s "$session" -c "$directory"
 else
   exec tmux new-session -s "$session" -c "$directory"
 fi
