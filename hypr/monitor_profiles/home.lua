@@ -16,8 +16,8 @@
 -- 5/3     1296x2304         2304x1296
 -- 1.875   1152x2048         2048x1152
 -- 2       1080x1920         1920x1080
-local left_scale = 1.25
-local right_scale = 1.25
+local left_scale = 4 / 3
+local right_scale = 4 / 3
 
 hl.env("GDK_SCALE", "2")
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.6 })

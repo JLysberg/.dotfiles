@@ -16,13 +16,13 @@
 -- 5/3     2304x1296          1536x960
 -- 1.875   2048x1152          -
 -- 2       1920x1080          1280x800
-local upper_scale = 1.25
+local upper_scale = 4 / 3
 local lower_scale = 4 / 3
 
 hl.env("GDK_SCALE", "2")
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1.6 })
 
-local upper = "HDMI-A-2"
+local upper = "HDMI-A-1"
 local lower = "DP-1"
 
 -- Recalculate logical positions from the modes and scales, keeping the lower
