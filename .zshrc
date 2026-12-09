@@ -121,6 +121,7 @@ claude-epic() {
 #
 
 alias k='kubectl'
+alias lz='lazygit'
 alias t="$HOME/.config/tmux/project"
 
 # Load local AKS credentials alongside the Twingate-managed kubeconfig.
