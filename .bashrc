@@ -22,6 +22,7 @@ source "$OMARCHY_PATH/default/bash/rc"
 # states from different panes to overwrite each other. Keep each launch local.
 alias codex='codex --no-daemon'
 alias k='kubectl'
+alias lz='lazygit'
 alias t="$HOME/.config/tmux/project"
 
 dpass() {
