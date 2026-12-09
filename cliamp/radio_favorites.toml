@@ -1,13 +1,4 @@
 [[station]]
-name = "Technolovers - PSYTRANCE"
-url = "https://stream.technolovers.fm/psytrance?ref=radiobrowser"
-country = "Germany"
-bitrate = 192
-codec = "MP3"
-tags = "dark psytrance,electronic,progressive psytrance,psytrance,trance"
-homepage = "https://technolovers.fm/"
-
-[[station]]
 name = "techno bunker"
 url = "https://stream.laut.fm/technobunkerfm"
 country = "Germany"
@@ -74,3 +65,21 @@ bitrate = 256
 codec = "MP3"
 tags = "deep house,techno"
 homepage = "http://www.1.fm/"
+
+[[station]]
+name = "SYNTHWAVE - atomicradio"
+url = "https://listen.atomic.radio/synthwave.m3u8"
+country = "Germany"
+bitrate = 352
+codec = "AAC"
+tags = "80s,atomicradio,chill,retrowave,study,synthwave"
+homepage = "https://atomic.radio/synthwave"
+
+[[station]]
+name = "Loca FM Tech House"
+url = "https://s2.we4stream.com/listen/loca_tech_house/live"
+country = "Spain"
+bitrate = 128
+codec = "MP3"
+tags = "music,spain"
+homepage = "https://www.locafm.com/tech-house/player.html"
